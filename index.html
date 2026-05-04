@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>運動許願池｜雙邊生態與熱度池展示版</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="stage">
+    <div class="phone">
+      <div class="screen">
+        <div class="notch"></div>
+        <div class="phone-statusbar" aria-hidden="true">
+          <div class="carrier">KSS mobile</div>
+          <div class="status-icons">
+            <svg class="status-icon signal-icon" viewBox="0 0 20 14" focusable="false">
+              <rect x="1" y="9" width="3" height="4" rx="1"></rect>
+              <rect x="6" y="6" width="3" height="7" rx="1"></rect>
+              <rect x="11" y="3" width="3" height="10" rx="1"></rect>
+              <rect x="16" y="0" width="3" height="13" rx="1"></rect>
+            </svg>
+            <svg class="status-icon wifi-icon" viewBox="0 0 18 14" focusable="false">
+              <path d="M2 5.3C5.9 2 12.1 2 16 5.3"></path>
+              <path d="M5 8.4C7.3 6.5 10.7 6.5 13 8.4"></path>
+              <path d="M7.8 11.2C8.5 10.7 9.5 10.7 10.2 11.2"></path>
+              <circle cx="9" cy="12.4" r="1"></circle>
+            </svg>
+            <svg class="status-icon battery-icon" viewBox="0 0 28 14" focusable="false">
+              <rect x="1" y="2" width="22" height="10" rx="3"></rect>
+              <rect x="24.5" y="5" width="2.5" height="4" rx="1"></rect>
+              <rect class="battery-fill" x="4" y="5" width="15" height="4" rx="1.5"></rect>
+            </svg>
+          </div>
+        </div>
+        <div id="appContainer" class="app-wrapper active">
+          <div class="header" id="appHeader">
+            <div class="header-left">
+              <button class="back-btn" id="backBtn">←</button>
+              <div>
+                <div class="sub" id="pageSub">Sports Wish Pool</div>
+                <div class="title" id="pageTitle">運動許願池</div>
+              </div>
+            </div>
+            <button class="icon-btn" onclick="requireAuth('memberProfile', null, true)">✦</button>
+          </div>
+
+          <div class="content" id="content"></div>
+
+          <div class="bottom-nav" id="bottomNav">
+            <button class="nav-btn active" id="nav-home" onclick="go('home', true)">
+              <span class="nav-emoji">🏠</span><span>首頁</span>
+            </button>
+            <button class="nav-btn" id="nav-results" onclick="go('results', true)">
+              <span class="nav-emoji">✨</span><span>推薦</span>
+            </button>
+            <button class="nav-btn" id="nav-provider" onclick="go('provider', true)">
+              <span class="nav-emoji">🚀</span><span>主辦端</span>
+            </button>
+            <button class="nav-btn" id="nav-records" onclick="requireAuth('memberProfile', null, true)">
+              <span class="nav-emoji">👤</span><span>我的</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

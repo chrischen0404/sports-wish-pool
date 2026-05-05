@@ -1255,7 +1255,7 @@ function render() {
       <input class="search" placeholder="搜尋籃球、瑜伽、肌力、親子活動...">
 
       <div class="section-title">
-        <span>願望故事熱度榜 TOP 3</span>
+        <span>願望故事熱度榜 TOP 5</span>
         <span class="linkish">點進去看熱度池</span>
       </div>
 
